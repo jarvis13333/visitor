@@ -1,0 +1,11 @@
+# Prevent direct URL access to sensitive folders
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    RewriteRule ^(includes|config|lang|setup)/ - [F,L]
+</IfModule>
+# Optional: deny access to .sql and .md in browser
+<FilesMatch "\.(sql|md)$">
+    <IfModule mod_authz_core.c>
+        Require all denied
+    </IfModule>
+</FilesMatch>
