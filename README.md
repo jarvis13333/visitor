@@ -168,15 +168,14 @@ visitor/
 
 ## 🖼️ Project Screenshots
 
-Put your images in `docs/screenshots/` using the filenames below (or change the `src` paths).
 
 <table border="0">
   <tr>
     <td width="50%">
-      <img width="100%" alt="Dashboard View" src="docs/screenshots/dashboard.png" />
+      <img width="100%" alt="Dashboard Scan View" src="https://github.com/user-attachments/assets/f4a3b47c-f329-4846-926d-8ed137526cdc" />
     </td>
     <td width="50%">
-      <img width="100%" alt="Visitor Management View" src="docs/screenshots/visitors.png" />
+      <img width="100%" alt="Visitor Management View" src="https://github.com/user-attachments/assets/538ccf66-809c-4594-9618-76b93a573c4b" />
     </td>
   </tr>
   <tr>
@@ -184,7 +183,7 @@ Put your images in `docs/screenshots/` using the filenames below (or change the 
       <img width="100%" alt="Check-in / Scan View" src="docs/screenshots/checkin.png" />
     </td>
     <td width="50%">
-      <img width="100%" alt="Settings View" src="docs/screenshots/settings.png" />
+      <img width="100%" alt="QR Code View" src="https://github.com/user-attachments/assets/670fef11-eef1-4a4c-9c2d-598474af9789" />
     </td>
   </tr>
 </table>
