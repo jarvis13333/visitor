@@ -93,17 +93,6 @@ A production-ready visitor management system built with PHP and MySQL — regist
 
 ---
 
-## 🎬 Project Walkthrough
-
-Click the preview image below to watch the full system walkthrough on Google Drive:
-
-<a href="YOUR_DRIVE_VIDEO_LINK" target="_blank">
-  <img width="100%" alt="Dashboard View" src="docs/screenshots/dashboard.png" />
-</a>
-
-> Replace `YOUR_DRIVE_VIDEO_LINK` with your Google Drive (or YouTube) URL, and drop the preview image at `docs/screenshots/dashboard.png`.
-
----
 
 ## 📁 Project Structure
 
